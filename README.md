@@ -76,7 +76,7 @@ The browser-delivered HTML, CSS, JavaScript and assets remain publicly readable.
 
 If you are hiring a graduate developer or would like to discuss my work, I would be happy to hear from you.
 
-**[Portfolio](https://sarva-uttam.github.io/PORTFOLIO/)** · **[LinkedIn](https://www.linkedin.com/in/uttam-torry-490702361/)** · **[Email](mailto:uttamtorry@gmail.com)** · **[CV](site/assets/Uttam-Torry-CV-2026.pdf)**
+**[Portfolio](https://sarva-uttam.github.io/PORTFOLIO/)** · **[LinkedIn](https://www.linkedin.com/in/uttam-torry-490702361/)** · **[Email](mailto:uttamtorry@gmail.com)** · **[CV](site/assets/CV.pdf)**
 
 ---
 
